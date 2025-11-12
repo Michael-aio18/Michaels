@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers for my girl</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #176656 0%, #1bc6a4 100%);
+            color: #eafffa;
+            font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+            min-height: 100vh;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(12, 130, 126, 0.95);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+            z-index: 1000;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 1rem 0;
+            gap: 2rem;
+        }
+        .nav-links a, .btn {
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+        }
+        .nav-links a:hover, .btn:hover {
+            background: #0fc668b6;
+            color: #176656;
+            box-shadow: 0 2px 8px rgba(23,102,86,0.15);
+        }
+        .list {
+            position: relative;
+            display: inline-block;
+        }
+        .list-content {
+            display: none;
+            position: absolute;
+            top: 110%;
+            left: 0;
+            background: #176656;
+            min-width: 180px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+            border-radius: 10px;
+            z-index: 10;
+            animation: fadeIn 0.3s;
+        }
+        .list-content a {
+            color: black;
+            padding: 12px 18px;
+            display: block;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: background 0.2s, color 0.2s;
+        }
+        .list-content a:hover {
+            background: #1bc6a4;
+            color: #176656;
+        }
+        .list:hover .list-content {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        .main-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 4px 24px rgba(23,102,86,0.18);
+            border: 4px solid #fffbe6;
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .intro {
+            background: rgba(21, 65, 65, 0.85);
+            color: #1bc6a4;
+            border-radius: 24px;
+            box-shadow: 0 4px 24px #58e2c677;
+            max-width: 500px;
+            margin: 120px auto 2rem auto;
+            padding: 2rem 2rem 1.5rem 2rem;
+            text-align: center;
+        }
+        h1 {
+            color: #fffbe6;
+            text-align: center;
+            margin-top: 120px;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            font-weight: 700;
+            text-shadow: 0 2px 8px #17665688;
+        }
+        h2 {
+            color: #0fc668b6;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        h3 {
+            text-align: center;
+            background: #176656;
+            margin: 1rem auto 0 auto;
+            padding: 0.8rem;
+            border-radius: 12px;
+            width: 90%;
+            color: #fffbe6;
+            font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+            font-size: 1.1rem;
+            font-weight: 500;
+            box-shadow: 0 2px 8px #1bc6a488;
+        }
+        a {
+            transition: color 0.2s;
+        }
+        @media (max-width: 600px) {
+            .intro { padding: 1rem; margin-top: 140px; }
+            h1 { font-size: 1.7rem; margin-top: 90px; }
+            .main-img { width: 120px; height: 120px; }
+            .nav-links { gap: 1rem; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li>
+                    <div class="list">
+                        <button class="btn">My man's contacts</button>
+                        <div class="list-content">
+                            <a href="mail to:machikamichael7@gmail.com" title="email address">📩 Email</a>
+                            <a href="tel:+265991281109">📞 Phone</a>
+                            <a href="https://wa.me/265991281109" target="_blank">📞 Whatsapp</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <h1><i style="color:#1bc6a4;">Hey Gracey, hope the day is as great as you are dummy</i></h1>
+    <div class="intro">
+        <img src="download.jpeg" alt="A photo of me" class="main-img">
+        <h2>Here are some Flowers for you boo</h2>
+        <h3>
+            <p> The flower might just be an image but it is the thought of me having them there for you that counts</p>
+            <p> with care, mwina nzakugulira pompano</p>
+            <p>and also i wish you nothing but the best during your exam period, you said it yourself. "it would be a flex saying that my girl is an engineer and an accountant so why not. Love you loads</p>
+            <p>Made by wokondedwa wako</p>
+        </h3>
+    </div>
+</body>
+</html>
